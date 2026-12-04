@@ -32,8 +32,12 @@ export HOMEBREW_GITHUB_API_TOKEN="$(gh auth token)"
 
 ```sh
 brew tap b2bc-devkit/tap
+brew trust b2bc-devkit/tap
 brew install --cask b2bc-devkit/tap/android-ui-mcp-server
 ```
+
+Homebrew 7 requires the explicit `brew trust` step because casks from
+third-party taps can execute installation code.
 
 Upgrade later with:
 

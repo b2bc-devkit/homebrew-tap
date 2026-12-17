@@ -1,10 +1,10 @@
 class AndroidUiMcpServer < Formula
   desc "Android MCP server with UI automation, WebView support, OCR and image recognition"
   homepage "https://github.com/b2bc-devkit/android-ui-mcp-server"
-  version "3.2.12"
+  version "3.2.14"
   license "GPL-3.0-or-later"
-  url "https://github.com/b2bc-devkit/android-ui-mcp-server/releases/download/v3.2.12/Android-UI-MCP-Server-3.2.12-macos-universal.tar.gz"
-  sha256 "975fcea2a6fb870dfabfd5b9b7e597d86f4349e9d8a49b7017e6dd5776909a5a"
+  url "https://github.com/b2bc-devkit/android-ui-mcp-server/releases/download/v3.2.14/Android-UI-MCP-Server-3.2.14-macos-universal.tar.gz"
+  sha256 "60c55b04ecfea86224fb899d328c04d5a40a2588d8e6c95ad0c225292b21944f"
 
   def install
     bin.install "android-ui-mcp-server"
